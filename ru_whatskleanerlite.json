@@ -7,16 +7,9 @@
     "url": "https://apps.rustore.ru/app/com.epicroyaleapps.mp3juicemusicstreaming"
   },
 
-		{
-    "appIcon": "https://i.ibb.co/xFKCCC1/whats-Direct.png",
-    "appName": "WhatsApp Direct",
-    "appDescription": "Отправляйте сообщения, не сохраняя номер!",
-    "url": "https://apps.rustore.ru/app/com.handytoolsapps.whatsappdirectmessage"
-  },
-
  {
     "appIcon": "https://i.ibb.co/zVdJn5Ck/qrpro.png",
-    "appName": "Сканер QR и штрих-кодов & генераторF",
+    "appName": "Сканер QR и штрих-кодов & генератор",
     "appDescription": "Сканируйте и создавайте QR-коды и штрихкоды!",
     "url": "https://www.rustore.ru/catalog/app/com.epicappsgallery.qrbarcodescannerapp"
   },
@@ -50,10 +43,10 @@
   },
 
 {
-	"appName": "IPTV Vega",
+	"appName": "IPTV плеер",
 	"appDescription": "IPTV плеер, M3U и Xtream",
 	"url": "https://www.rustore.ru/catalog/app/com.handytoolsapps.onlinetvstreaming",
-	"appIcon": "https://i.ibb.co/rftBWrXW/iptv-new.png"
+	"appIcon": "https://i.ibb.co/sdLdfbYZ/iptv-new.png"
 },
   
    {

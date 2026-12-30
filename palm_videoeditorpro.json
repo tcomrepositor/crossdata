@@ -1,0 +1,52 @@
+[
+
+{
+  "appName": "Mp3 Juice",
+  "appDescription": "Free non stop music",
+  "url": "https://www.palmplaystore.com/detail/com.epicroyaleapps.mp3juicemusicstreaming",
+  "appIcon": "https://i.ibb.co/ynWwhLB9/mp3Juice.png"
+},
+
+ {
+  "appName": "Documents Reader Pro",
+  "appDescription": "Read PDF, Word, Excel & PowerPoint files — all in one app!",
+  "url": "https://www.palmplaystore.com/detail/com.epicroyaleappsgallery.alldocumentreaderpdf",
+  "appIcon": "https://i.ibb.co/N270yCJb/documentsreaderpro.png"
+},
+
+ {
+    "appIcon": "https://images2.imgbox.com/a6/e6/Pslyv2lK_o.png",
+    "appName": "IPTV",
+    "appDescription": "Smart Online Tv player for phoenes and tablets",
+    "url": "https://www.palmplaystore.com/detail/com.handytoolsapps.onlinetvstreaming"
+  },
+
+    {
+  "appName": "Skins & Maps for Minecraft",
+  "appDescription": "Skins, editor and maps for Minecraft",
+  "url": "https://www.palmplaystore.com/detail/",
+  "appIcon": "https://i.ibb.co/20r42332/whatsdelete.png"
+},
+
+{
+  "appName": "QR Code & Barcode Scanner",
+  "appDescription": "QR & barcode scanner & Generator",
+  "url": "https://www.palmplaystore.com/detail/com.epicappsgallery.qrbarcodescannerapp",
+  "appIcon": "https://i.ibb.co/pQy1FHb/qr-gnerator.png"
+},
+
+{
+  "appName": "BiliMate",
+  "appDescription": "Video downloader for Bilimate",
+  "url": "https://www.palmplaystore.com/detail/com.epicroyaleappsgallery.bilimate",
+  "appIcon": "https://i.ibb.co/HLFrRQXB/bilimate.png"
+},
+
+{
+  "appName": "Video Editor Pro",
+  "appDescription": "For all puzzle games fans!",
+  "url": "https://www.palmplaystore.com/detail/com.epicroyaleappsgallery.videoeditorapp",
+  "appIcon": "https://i.ibb.co/BVWVzDtV/videopro.png"
+}
+
+]

@@ -14,6 +14,13 @@
   "appIcon": "https://i.ibb.co/N270yCJb/documentsreaderpro.png"
 },
 
+{
+  "appName": "Cleaner For WhatsApp",
+  "appDescription": "Smart media cleaner for WhatsApp!",
+  "url": "https://www.palmplaystore.com/detail/com.epicroyaleappslab.whatsappcleaner.junkcleaner",
+  "appIcon": "https://i.ibb.co/rRknz018/whats-direct.png"
+},
+
  {
     "appIcon": "https://images2.imgbox.com/a6/e6/Pslyv2lK_o.png",
     "appName": "IPTV",
@@ -24,7 +31,7 @@
     {
   "appName": "Skins & Maps for Minecraft",
   "appDescription": "Skins, editor and maps for Minecraft",
-  "url": "https://www.palmplaystore.com/detail/",
+  "url": "https://www.palmplaystore.com/detail/com.handytoolsapps.minecraftanimeskinapp",
   "appIcon": "https://i.ibb.co/20r42332/whatsdelete.png"
 },
 
@@ -40,13 +47,6 @@
   "appDescription": "Video downloader for Bilimate",
   "url": "https://www.palmplaystore.com/detail/com.epicroyaleappsgallery.bilimate",
   "appIcon": "https://i.ibb.co/HLFrRQXB/bilimate.png"
-},
-
-{
-  "appName": "Video Editor Pro",
-  "appDescription": "For all puzzle games fans!",
-  "url": "https://www.palmplaystore.com/detail/com.epicroyaleappsgallery.videoeditorapp",
-  "appIcon": "https://i.ibb.co/BVWVzDtV/videopro.png"
 }
 
 ]
